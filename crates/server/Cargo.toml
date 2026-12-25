@@ -33,13 +33,6 @@ aes-gcm = "0.10"
 tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
 
-[dev-dependencies]
-flate2 = "1"
-tar = "0.4"
-honeycomb-client.workspace = true
-tower = { version = "0.5", features = ["util"] }
-http-body-util = "0.1"
-wiremock = "0.6"
 
 [target.'cfg(unix)'.dependencies]
 space-station = "=0.1.1"
